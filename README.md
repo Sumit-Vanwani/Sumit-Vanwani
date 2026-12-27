@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Sumit-Vanwani
-- 👀 I’m interested in App Development
-- 🌱 I’m currently learning Java/Kotlin
+- 👀 I’m interested in Webapp Development through AI. 
+- 🌱 I’m currently pursuing MCA
 - 💞️ I’m looking to collaborate on Apps Building
 - 📫 How to reach me ...
 
